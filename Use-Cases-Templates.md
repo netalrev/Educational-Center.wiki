@@ -49,6 +49,26 @@ Signed in as an administrator and there is at-least one pending activity applica
 (For users applications) If the application was denied, the user will not be registered to the activity.
 ***
 ### Name:
+Manage Own Activities
+### Actors:
+Content supplier	
+### Pre-Condition: 
+Signed in as an Content supplier.
+### Basic Flow:
+1. The content supplier will enter the “Manage My Activities” page.
+2. (For adding content) The content supplier will fill all required information about the content, such as name, description, image, time, etc.  
+(For editing content) The content supplier will change the information about the content, such as name, description, image, time, etc.
+(For deleting content) The content supplier will choose the activity he would like to remove and press the delete button
+3. (For adding/editing content) After approved, the content status for the content supplier will change from "pending" to "approved" and will be available for all users.
+### Alternate Flow:
+3: If denied, the content status will be now “denied”.
+### Exceptions Flow:
+-
+### Post Condition:
+(For adding/editing content) After approved, the content will be visible to all registered users. if didn't approved it will not become visible.  
+(For deleting) The content will remove from the database, and will not be visible to all registered users.
+***
+### Name:
 Activity Attendance Report
 ### Actors:
 Content suppliers	
