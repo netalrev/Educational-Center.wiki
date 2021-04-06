@@ -89,3 +89,24 @@ Registered and logged-in as a content supplier, there’s at-least one finished 
 ### Post Condition:
 All the updates from the attendance report are visible to the users who registered to the activity.
 ***
+### Name:
+Search Activity
+### Actors:
+Users
+### Pre-Condition: 
+Registered and logged in as an approved user.
+### Basic Flow:
+1. The user enters the activities section.
+2. The activities catalogue will display to the user.
+3. The user enters a key-word to search related activities.
+4. The system will show a list of all the activities related to the searched key-word.
+5. The system will display a list of all key-word related activities.
+### Alternate Flow:
+3: The user enters a specific course name.
+4: The system will display a list with the desired course on top (If there’s one), and other related courses.  
+If no activities matches the searched key-word, notify the users.
+### Exceptions Flow:
+-
+### Post Condition:
+A list of all activities that matches the searched key-word is displayed  to the user.
+***
