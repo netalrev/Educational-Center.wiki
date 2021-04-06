@@ -63,7 +63,7 @@ Signed in as an Content supplier.
 ### Alternate Flow:
 3: If denied, the content status will be now “denied”.
 ### Exceptions Flow:
----
+--
 ### Post Condition:
 (For adding/editing content) After approved, the content will be visible to all registered users. if didn't approved it will not become visible.  
 (For deleting) The content will remove from the database, and will not be visible to all registered users.
@@ -106,7 +106,7 @@ Registered and logged in as an approved user.
 4: The system will display a list with the desired course on top (If there’s one), and other related courses.  
 If no activities matches the searched key-word, notify the users.
 ### Exceptions Flow:
----
+--
 ### Post Condition:
 A list of all activities that matches the searched key-word is displayed  to the user.
 ***
