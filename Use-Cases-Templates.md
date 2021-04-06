@@ -110,3 +110,21 @@ If no activities matches the searched key-word, notify the users.
 ### Post Condition:
 A list of all activities that matches the searched key-word is displayed  to the user.
 ***
+### Name:
+Manage Activity Participation
+### Actors:
+Users
+### Pre-Condition: 
+Signed in as a user, there are activities in the catalogue.
+### Basic Flow:
+1. The user will pick an activity from the activity’s catalogue and press the register button.
+(If registered, the button will become to unregister button for cancel the registration).
+2. The user will be requested to confirm his desire to register to the activity.
+3. After confirming, the user will get a message that he's been added to the pending list for the activity.
+### Alternate Flow:
+--
+### Exceptions Flow:
+--
+### Post Condition:
+If registered, the user will receive a message notifying him that his registration is pending.
+***
