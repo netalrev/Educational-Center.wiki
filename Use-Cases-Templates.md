@@ -40,6 +40,6 @@ Signed in as an administrator
 ### Exceptions Flow:
 3. (b) There are no applications to review.
 ### Post Condition:
-(a) The user will be removed from the database.
+(a) The user will be removed from the database.  
 (b) The user's status in the data-base has been updated accordingly, if approved he'll be able to register to courses. If denied, will receive an e-mail with the denial reason.
 ***
