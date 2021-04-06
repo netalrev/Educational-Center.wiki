@@ -5,8 +5,8 @@
 | A2 |The admin will approve each registration to complete|Functional|
 | A3 |The user will be able to view his own personal progress|Functional|
 | A4 |The admin will approve each activity publication to complete|Functional|
-| B0 |The site will be desinged as a catalogue|Non-Functional|
+| A5 |The site will be desinged as a catalogue|Functional|
+| B0 | ...|Non-Functional|
 | B1 | ...|Non-Functional|
 | B2 | ...|Non-Functional|
 | B3 | ...|Non-Functional|
-| B4 | ...|Non-Functional|
