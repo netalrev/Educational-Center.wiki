@@ -1,6 +1,6 @@
 | Req. ID|Requirement Description|Functional / Non-Functional|
 | --- | --- | --- |
-| A0 | ...|Functional|
+| A0 |The site will support both mobile and desktop|Functional|
 | A1 | ...|Functional|
 | A2 | ...|Functional|
 | A3 | ...|Functional|
