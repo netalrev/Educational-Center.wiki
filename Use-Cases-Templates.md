@@ -8,18 +8,18 @@ Signed in as an administrator
 ### Basic Flow:
 1. The administrator will enter the manage user area.  
 2. The administrator will choose if he would like to delete user or pick one application to review.  
-3. (Delete) Choose a user from the list to remove.         
+3. (Delete user) Choose a user from the list to remove.         
 (Confirmation application) Viewing the list, the administrator will pick one application to review.    
-4. (Confirmation application) After reviewing the application manually, the administrator approves the application by pressing the button at the bottom of the page.  
-5. (Confirmation application) After approved, the user's status in the data-base will change from "pending" to "approved".  
+4. (Application confirmation) After reviewing the application manually, the administrator approves the application by pressing the button at the bottom of the page.  
+5. (Application confirmation) After approved, the user's status in the data-base will change from "pending" to "approved".  
 ### Alternate Flow:  
-4: (Confirmation application) After reviewing the application, the administrator denies the application by pressing the button at the bottom of the page, after pressing the button the administrator will provide the reason for the denial.   
-5: (Confirmation application) After denied, the user's status in the data-base will change from "pending" to "denied".
+4: (Application confirmation) After reviewing the application, the administrator denies the application by pressing the button at the bottom of the page, after pressing the button the administrator will provide the reason for the denial.   
+5: (Application confirmation) After denied, the user's status in the data-base will change from "pending" to "denied".
 ### Exceptions Flow:  
-3: (Confirmation application) There are no applications to review.
+3: (Application confirmation) There are no applications to review.
 ### Post Condition:
-(Delete) The user will be removed from the database.  
-(Confirmation application) The user's status in the data-base has been updated accordingly, if approved he'll be able to register to courses. If denied, will receive an e-mail with the denial reason.
+(Delete user) The user will be removed from the database.  
+(Application confirmation) The user's status in the data-base has been updated accordingly, if approved he'll be able to register to courses. If denied, will receive an e-mail with the denial reason.
 ***
 ### Name:
 Manage Activities
@@ -32,21 +32,21 @@ Signed in as an administrator and there is at-least one pending activity applica
 2. Viewing the list, the administrator will pick one application to review.
 3. After reviewing the application manually, the administrator approves the application by pressing the button at the bottom of the page.
 4. After approved, the application's status in the data-base will change from "pending" to "approved".
-5. (For activity applications) After the data-base update, the activity now is visible to all approved users and they may register to the activity.
-6. (For activity applications) The contact supplier will be notified that his activity has been approved.  
-(For users applications) The user will be notified that his applying has been approved.
+5. (Activity applications) After the data-base update, the activity now is visible to all approved users and they may register to the activity.
+6. (Activity applications) The contact supplier will be notified that his activity has been approved.  
+(User applications) The user will be notified that his applying has been approved.
 ### Alternate Flow:
 3: After reviewing the application, the administrator denies the application by pressing the button at the bottom of the page, after pressing the button the administrator will provide the reason for the denial.  
 4: After denied, the application's status in the data-base will change from "pending" to "denied".  
-6: (For activity applications) The contact supplier will receive a message notifying him that his activity has been denied.
+6: (Activity applications) The contact supplier will receive a message notifying him that his activity has been denied.
 (For users applications) The user will receive a message notifying him that his activity registration has been denied.
 ### Exceptions Flow:
 2: There are no applications to review.
 ### Post Condition:
-1: (For activity applications) If the application was approved, it is now visible to all approved users, and they may now register.  
+1: (Activity applications) If the application was approved, it is now visible to all approved users, and they may now register.  
 (For users applications) If the application was approved, the user will be registered to the activity.  
-2: (For activity applications) If the application was denied, it will not be visible and the supplier will be notified.
-(For users applications) If the application was denied, the user will not be registered to the activity.
+2: (Activity applications) If the application was denied, it will not be visible and the supplier will be notified.
+(User applications) If the application was denied, the user will not be registered to the activity.
 ***
 ### Name:
 Manage Own Activities
@@ -56,17 +56,17 @@ Content supplier
 Signed in as an Content supplier.
 ### Basic Flow:
 1. The content supplier will enter the “Manage My Activities” page.
-2. (For adding content) The content supplier will fill all required information about the content, such as name, description, image, time, etc.  
-(For editing content) The content supplier will change the information about the content, such as name, description, image, time, etc.
-(For deleting content) The content supplier will choose the activity he would like to remove and press the delete button
-3. (For adding/editing content) After approved, the content status for the content supplier will change from "pending" to "approved" and will be available for all users.
+2. (Upload content) The content supplier will fill all required information about the content, such as name, description, image, time, etc.  
+(Edit content) The content supplier will change the information about the content, such as name, description, image, time, etc.
+(Delete content) The content supplier will choose the activity he would like to remove and press the delete button
+3. (Upload content/Edit content) After approved, the content status for the content supplier will change from "pending" to "approved" and will be available for all users.
 ### Alternate Flow:
 3: If denied, the content status will be now “denied”.
 ### Exceptions Flow:
 --
 ### Post Condition:
-(For adding/editing content) After approved, the content will be visible to all registered users. if didn't approved it will not become visible.  
-(For deleting) The content will remove from the database, and will not be visible to all registered users.
+(Upload content/Edit content) After approved, the content will be visible to all registered users. if didn't approved it will not become visible.  
+(Delete content) The content will remove from the database, and will not be visible to all registered users.
 ***
 ### Name:
 Activity Attendance Report
