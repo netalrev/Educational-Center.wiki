@@ -20,3 +20,4 @@ Registered and logged-in as a content supplier, there’s at-least one finished 
 2.There is no done activities for the supplier.
 ### Post Condition:
 All the updates from the attendance report are visible to the users who registered to the activity.
+***
