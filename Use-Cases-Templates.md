@@ -31,8 +31,8 @@ Signed in as an administrator
 1. The administrator will enter the manage user area.
 2. The administrator will choose if he would like to delete user or pick one application to review 
 3.a (Delete) Choose a user from the list to remove
-3.b. (Confirmation application) Viewing the list, the administrator will pick one application to review 
-4.b. After reviewing the application manually, the administrator approves the application by pressing the button at the bottom of the page.
+3.b (Confirmation application) Viewing the list, the administrator will pick one application to review 
+4.b After reviewing the application manually, the administrator approves the application by pressing the button at the bottom of the page.
 5.b. After approved, the user's status in the data-base will change from "pending" to "approved".
 ### Alternate Flow:
 4.b. After reviewing the application, the administrator denies the application by pressing the button at the bottom of the page, after pressing the button the administrator will provide the reason for the denial.
