@@ -37,13 +37,16 @@ Signed in as an administrator and there is at-least one pending activity applica
 (For users applications) The user will be notified that his applying has been approved.
 ### Alternate Flow:
 3: After reviewing the application, the administrator denies the application by pressing the button at the bottom of the page, after pressing the button the administrator will provide the reason for the denial.  
-4: After denied, the activity’s status in the data-base will change from "pending" to "denied".  
-5: The contact supplier will receive a message notifying him that his course has been denied.
+4: After denied, the application's status in the data-base will change from "pending" to "denied".  
+6: (For activity applications) The contact supplier will receive a message notifying him that his activity has been denied.
+(For users applications) The user will receive a message notifying him that his activity registration has been denied.
 ### Exceptions Flow:
 2: There are no applications to review.
 ### Post Condition:
-1: If the application was approved, it is now visible to all approved users, and they may now register.  
-2: If the application was denied, it will not be visible and the supplier will be notified.
+1: (For activity applications) If the application was approved, it is now visible to all approved users, and they may now register.  
+(For users applications) If the application was approved, the user will be registered to the activity.  
+2: (For activity applications) If the application was denied, it will not be visible and the supplier will be notified.
+(For users applications) If the application was denied, the user will not be registered to the activity.
 ***
 ### Name:
 Activity Attendance Report
