@@ -1,10 +1,10 @@
-### [Home]()
+### [`Home`]()
 - [Home](Home)
-- [Team-Members](Team-Members)
+- [Team Members](Team-Members)
 ---
-### [Planning]()
+### [`Planning`]()
 - [Requirements](Requirements)
-- [Use-Cases-Diagram](Use-Cases-Diagram)
-- [Use-Cases-Templates](Use-Cases-Templates)
-- [Software-Design-Specification](Software-Design-Specification)
+- [Use Cases Diagram](Use-Cases-Diagram)
+- [Use Cases Templates](Use-Cases-Templates)
+- [Software Design Specification](Software-Design-Specification)
 ---
