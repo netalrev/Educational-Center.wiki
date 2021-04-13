@@ -1,8 +1,8 @@
-### [Home](Home)
+### [Home]()
 - [Home](Home)
 - [Team-Members](Team-Members)
 ---
-### [Planning](Planning)
+### [Planning]()
 - [Use-Cases-Diagram](Use-Cases-Diagram)
 - [Requirements](Requirements)
 - [Use-Cases-Diagram](Use-Cases-Diagram)
