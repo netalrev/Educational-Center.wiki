@@ -11,7 +11,7 @@ This document will help us improve the communication between the components and 
 * Preparing a clear and orderly structure for the code.
 
 # UML Modeling
-https://github.com/netalrev/Educational-Center/blob/main/Class%20Diagram.png?raw=true
+![](https://github.com/netalrev/Educational-Center/blob/main/Class%20Diagram.png?raw=true)
 ---
 
 
