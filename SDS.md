@@ -13,7 +13,7 @@ This document will help us improve the communication between the components and 
 # UML Modeling
 ![](https://github.com/netalrev/Educational-Center/blob/main/Class%20Diagram.png?raw=true)
 ---
-
+![](https://github.com/netalrev/Educational-Center/blob/main/Deployment%20Diagram.jpeg?raw=true)
 
 
 # Architecture:
