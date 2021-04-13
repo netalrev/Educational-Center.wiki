@@ -1,3 +1,21 @@
+## Introduction Document Goals:
+In this document we will describe in detail the software architecture and project design using the use cases and requirements we have described, in order to provide multiple views on system design.
+This document will help us improve the communication between the components and better understand the system. 
+   
+**The main goals of architecture-design page are:**
+* Determine an anchor for the system in the pre-exercise stage.
+* Planning and preparation for the system - for proper and efficient implementation.
+* Help with splitting and understanding tasks.
+* Risk management and priorities.
+* Checking the integrity of the software design.
+* Preparing a clear and orderly structure for the code.
+
+
+
+
+
+
+
 # Architecture:
 
 ---
