@@ -23,14 +23,42 @@ The diagram describes the connection between the front-end and the back-end.
 
 This class diagram describe how the classes are connected to each other what functions and attributes each one of them has.
 ---
+* Crc Cards:
 
+....
 
-# Architecture:
-
+These cards describe some of our important classes and the collaboration between them.
 ---
-# Detailed design of the DB components:
+* ... Sequence Diagram or State Diagram:
 
+....
+
+In this sequence we describe one of our main function that needed in the app.
+---
 ---
 # Risk Assessment:
+
+....
+
+This Risk Assessment....
+---
+# Persistence:
+* 
+*  
+*  
+*  
+---
+# Initial Test Planing:
+* 
+* 
+* 
+* 
+---
+(Temp)  
+
+Until 18/04:
+* Architecture. 
+* Detailed design of the DB components. 
+* Risk Assessment. 
 
 ---
