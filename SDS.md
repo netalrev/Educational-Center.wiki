@@ -11,9 +11,18 @@ This document will help us improve the communication between the components and 
 * Preparing a clear and orderly structure for the code.
 
 # UML Modeling
-![](https://github.com/netalrev/Educational-Center/blob/main/Class%20Diagram.png?raw=true)
----
+* Deployment Diagram:
+
 ![](https://github.com/netalrev/Educational-Center/blob/main/Deployment%20Diagram.jpeg?raw=true)
+
+The diagram describes the connection between the front-end and the back-end.
+---
+* Class Diagram:
+
+![](https://github.com/netalrev/Educational-Center/blob/main/Class%20Diagram.png?raw=true)
+
+This class diagram describe how the classes are connected to each other what functions and attributes each one of them has.
+---
 
 
 # Architecture:
