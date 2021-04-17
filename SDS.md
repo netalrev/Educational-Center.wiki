@@ -21,13 +21,7 @@ The diagram describes the connection between front-end and back-end.
 
 ![](https://github.com/netalrev/Educational-Center/blob/main/Class%20Diagram.png?raw=true)
 
-This class diagram describe how the classes are connected to each other what functions and attributes each one of them has.
----
-* Crc Cards:
-
-....
-
-These cards describe some of our important classes and the collaboration between them.
+This class diagram describes how the classes are connected to each other, what functions and attributes each one of them has.
 ---
 * Add Activity Sequence Diagram:
 
@@ -37,14 +31,12 @@ These cards describe some of our important classes and the collaboration between
 
 ![](https://github.com/netalrev/Educational-Center/blob/main/Seq2%20Diagram.JPG?raw=true)
 
-In this sequences we describe few of our main functions that needed in the website.
+In this sequences we describe few of our main functions that are needed in the website.
 ---
 ---
 # Risk Assessment:
 
-....
 
-This Risk Assessment....
 ---
 # Initial Test Planing:
 * Check accessing from different Mobile Phones and PC Browsers to make sure that the design is working good.
