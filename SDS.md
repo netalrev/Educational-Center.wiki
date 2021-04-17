@@ -42,15 +42,11 @@ In this sequences we describe few of our main functions that are needed in the w
 | 3 | Time shortage | Medium | High | Work with an agile method, assign a scrum master and hold stand-up meetings every morning to get updated with the teammates. Work on short sprints – two weeks | - |
 | 4 | Late features updates, not fully defined requirements for features | High | Medium | Keep the client updated with the progress of the product, every two weeks. Be agile and prepared for changes | Discuss with the client if the changes are possible and if they are, implement them quickly to avoid time issues |
 | 5 | New technologies and unfamiliar environments | High | High | Split the work between the team and maximize production | Learn new technologies and study tutorials |
-
-
 ---
-# Initial Test Planing:
-* Check accessing from different Mobile Phones and PC Browsers to make sure that the design is working good.
-* Access as the admin for checking that all the admin features are working correct.
-* Trying to save a lot of information on owr DB and see how we maintain it effectively.
-* Check Add and remove Activity by the Content Supplier.
-*
-*
-*
+# Initial Test Planning:
+* Check accessing from different Mobile Phones and PC Browsers to make sure that the design is responsive.
+* Try to store a large size of information in our DB to see how we store it effectively.
+* Access as an admin in order to check that all the admin features are working correctly.
+* Access as a content supplier in order to check it's functions.
+* Access as a user in order to Check to check it's functions.
 ---
