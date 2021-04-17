@@ -29,9 +29,9 @@ This class diagram describe how the classes are connected to each other what fun
 
 These cards describe some of our important classes and the collaboration between them.
 ---
-* ... Sequence Diagram or State Diagram:
+* Add Activity Sequence Diagram:
 
-....
+![](https://github.com/netalrev/Educational-Center/blob/main/Seq%20Diagram.JPG?raw=true)
 
 In this sequence we describe one of our main function that needed in the app.
 ---
@@ -42,23 +42,9 @@ In this sequence we describe one of our main function that needed in the app.
 
 This Risk Assessment....
 ---
-# Persistence:
-* 
-*  
-*  
-*  
----
 # Initial Test Planing:
 * 
 * 
 * 
 * 
----
-(Temp)  
-
-Until 18/04:
-* Architecture. 
-* Detailed design of the DB components. 
-* Risk Assessment. 
-
 ---
