@@ -33,7 +33,11 @@ These cards describe some of our important classes and the collaboration between
 
 ![](https://github.com/netalrev/Educational-Center/blob/main/Seq%20Diagram.JPG?raw=true)
 
-In this sequence we describe one of our main function that needed in the app.
+* Register Sequence Diagram:
+
+![](https://github.com/netalrev/Educational-Center/blob/main/Seq2%20Diagram.JPG?raw=true)
+
+In this sequences we describe few of our main function that needed in the website.
 ---
 ---
 # Risk Assessment:
