@@ -38,8 +38,7 @@ In this sequences we describe few of our main functions that are needed in the w
 | # | Risk | Probability | Severity | Steps to reduce risk | Response |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Data-base storage is full | Medium | High | Delete unnecessary activities from the data-base.
-We will try to minimize the size of the files at the data-base
- | We'll notify the association of the situation and ask them to acquire more storage |
+We will try to minimize the size of the files at the data-base | We'll notify the association of the situation and ask them to acquire more storage |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
 |  |  |  |  |  |  |
