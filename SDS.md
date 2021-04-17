@@ -37,7 +37,7 @@ These cards describe some of our important classes and the collaboration between
 
 ![](https://github.com/netalrev/Educational-Center/blob/main/Seq2%20Diagram.JPG?raw=true)
 
-In this sequences we describe few of our main function that needed in the website.
+In this sequences we describe few of our main functions that needed in the website.
 ---
 ---
 # Risk Assessment:
