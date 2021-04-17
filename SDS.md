@@ -47,8 +47,11 @@ In this sequences we describe few of our main functions that needed in the websi
 This Risk Assessment....
 ---
 # Initial Test Planing:
-* 
-* 
-* 
-* 
+* Check accessing from different Mobile Phones and PC Browsers to make sure that the design is working good.
+* Access as the admin for checking that all the admin features are working correct.
+* Trying to save a lot of information on owr DB and see how we maintain it effectively.
+* Check Add and remove Activity by the Content Supplier.
+*
+*
+*
 ---
