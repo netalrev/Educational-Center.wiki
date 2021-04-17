@@ -38,12 +38,14 @@ In this sequences we describe few of our main functions that are needed in the w
 | # | Risk | Probability | Severity | Steps to reduce risk | Response |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Data-base storage is full | Medium | High | Delete unnecessary activities from the data-base. We will try to minimize the size of the files at the data-base | We'll notify the association of the situation and ask them to acquire more storage |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
-|  |  |  |  |  |  |
+| 2 | New Organization – Unknown design fundamentals  | Medium | Low | Have a meeting with the client regarding the design and fully understand.
+We also designed a logo to work with temporarily |  -|
+| 3 | Time shortage | Medium | High | Work with an agile method, assign a scrum master and hold stand-up meetings every morning to get updated with the teammates.
+Work on short sprints – two weeks
+ | - |
+| 4 |  |  |  |  |  |
+| 5 |  |  |  |  |  |
+
 
 ---
 # Initial Test Planing:
