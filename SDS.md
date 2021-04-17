@@ -15,7 +15,7 @@ This document will help us improve the communication between the components and 
 
 ![](https://github.com/netalrev/Educational-Center/blob/main/Deployment%20Diagram.jpeg?raw=true)
 
-The diagram describes the connection between the front-end and the back-end.
+The diagram describes the connection between front-end and back-end.
 ---
 * Class Diagram:
 
