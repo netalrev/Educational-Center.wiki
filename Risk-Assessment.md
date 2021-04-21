@@ -6,4 +6,3 @@
 | 4 | Late features updates, not fully defined requirements for features | High | Medium | Keep the client updated with the progress of the product, every two weeks. Be agile and prepared for changes | Discuss with the client if the changes are possible and if they are, implement them quickly to avoid time issues |
 | 5 | New technologies and unfamiliar environments | High | High | Split the work between the team and maximize production | Learn new technologies and study tutorials |
 ---
-Changes might be applied..
